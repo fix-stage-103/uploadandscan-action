@@ -1,3 +1,1 @@
-Adding the Readme.md
-Now Sanity Testing
-SCA 
+Updated README Content for dev-25
